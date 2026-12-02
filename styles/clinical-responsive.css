@@ -1,0 +1,140 @@
+@media (max-width: 700px) {
+  .flow-card {
+    margin: 30px auto 0;
+    padding: 25px 20px;
+    border-radius: 9px;
+  }
+  .flow-card h1 {
+    font-size: 22px;
+    letter-spacing: -0.8px;
+  }
+  .flow-subtitle {
+    font-size: 12px;
+  }
+  .flow-icon {
+    height: 42px;
+    width: 42px;
+  }
+  .mock-notice {
+    font-size: 11px;
+    padding: 11px 12px;
+    margin-top: 17px;
+  }
+  .question-list {
+    gap: 26px;
+  }
+  .question-list legend {
+    font-size: 13px;
+  }
+  .answer-options {
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .answer-options label {
+    font-size: 11px;
+    padding: 9px 10px;
+    gap: 6px;
+    flex: initial;
+    min-height: 40px;
+  }
+  .flow-actions {
+    gap: 8px;
+    margin-top: 28px;
+    padding-top: 20px;
+    flex-wrap: wrap;
+  }
+  .flow-actions > .primary-button {
+    font-size: 12px;
+    padding: 12px 14px;
+    gap: 12px;
+  }
+  .secondary-button {
+    font-size: 11px;
+    padding: 11px 12px;
+  }
+  .red-flag-options {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .red-flag-options label {
+    font-size: 12px;
+    padding: 13px;
+  }
+  .red-flag-alert {
+    padding: 16px 12px;
+    gap: 9px;
+  }
+  .red-flag-alert h2 {
+    font-size: 13px;
+  }
+  .red-flag-alert p {
+    font-size: 11px;
+  }
+  .red-flag-alert > svg {
+    width: 18px;
+  }
+  .results-page {
+    margin: 35px auto 0;
+  }
+  .result-intro h1 {
+    font-size: 24px;
+  }
+  .result-intro p {
+    font-size: 12px;
+  }
+  .mobile-break {
+    display: block;
+  }
+  .session-summary {
+    gap: 8px;
+    font-size: 12px;
+  }
+  .session-summary .text-button {
+    font-size: 10px;
+  }
+  .result-card-heading {
+    padding: 20px 17px 0;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .result-card-heading h2 {
+    font-size: 17px;
+  }
+  .result-number {
+    font-size: 20px;
+  }
+  .match-level {
+    font-size: 10px;
+    padding: 4px 7px;
+  }
+  .result-card-body {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px 18px;
+  }
+  .matching-features {
+    font-size: 12px;
+  }
+  .disease-detail-button {
+    padding: 13px 18px;
+  }
+  .results-note {
+    font-size: 11px;
+    text-align: left;
+  }
+  .no-results {
+    padding: 30px 15px;
+  }
+  .no-results h2 {
+    font-size: 15px;
+  }
+  .no-results p {
+    font-size: 12px;
+  }
+  .modal-content {
+    padding: 23px;
+  }
+  .modal-content h2 {
+    font-size: 17px;
+  }
+}

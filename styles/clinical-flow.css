@@ -1,0 +1,453 @@
+.main-flow {
+  min-height: calc(100vh - 159px);
+}
+.flow-card {
+  max-width: 730px;
+  margin: 50px auto 30px;
+  padding: 40px 46px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  box-shadow: 0 8px 40px #0b2a4a04;
+  animation: fade-in 0.3s ease;
+}
+.flow-icon {
+  height: 48px;
+  width: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #eff5ff;
+  color: var(--blue);
+  margin-bottom: 20px;
+}
+.flow-card h1 {
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+.flow-subtitle {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 9px;
+}
+.mock-notice {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: #f4f7fb;
+  border: 1px solid #e6ecf3;
+  color: #7c8ca0;
+  font-size: 11px;
+  padding: 12px 15px;
+  border-radius: 7px;
+  line-height: 1.8;
+  margin-top: 22px;
+}
+.mock-notice strong {
+  font-weight: 600;
+  color: #596f88;
+}
+.question-list {
+  display: grid;
+  gap: 28px;
+  margin-top: 32px;
+}
+.question-list fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.question-list legend {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.question-list legend > span {
+  font-size: 11px;
+  color: #8facd4;
+  margin-right: 12px;
+  font-weight: 500;
+}
+.answer-options {
+  display: flex;
+  gap: 8px;
+}
+.answer-options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 11px;
+  color: #687c93;
+  padding: 10px 14px;
+  flex: 1;
+  white-space: nowrap;
+}
+.answer-options label.selected {
+  border-color: #aac8ff;
+  color: var(--blue);
+  background: #f2f7ff;
+}
+.answer-options input {
+  margin: 0;
+}
+.flow-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 34px;
+  padding-top: 24px;
+  border-top: 1px solid #e9eef4;
+}
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 11px 15px;
+  font-size: 11px;
+  background: #fff;
+  color: #6e8197;
+}
+.secondary-button:hover {
+  background: #f5f8fc;
+  color: var(--navy);
+}
+.red-flag-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 28px 0;
+}
+.red-flag-options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 15px 13px;
+  font-size: 12px;
+  color: #62768d;
+  cursor: pointer;
+}
+.red-flag-options label.selected {
+  border-color: #f2b9bb;
+  background: #fff7f7;
+  color: #b34248;
+}
+.red-flag-options label input {
+  accent-color: var(--danger);
+}
+.red-flag-options .none-option {
+  grid-column: 1/-1;
+  justify-content: flex-start;
+  margin-top: 4px;
+}
+.none-option > svg {
+  margin-left: auto;
+  color: #adc0d0;
+}
+.red-flag-options .none-option.selected {
+  border-color: #b4d0ff;
+  background: #f4f8ff;
+  color: var(--blue);
+}
+.red-flag-options .none-option input {
+  accent-color: var(--blue);
+}
+.red-flag-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 21px;
+  background: #fff5f5;
+  border: 1px solid #f5d0d1;
+  border-radius: 9px;
+  color: #bc444b;
+  margin: 20px 0;
+}
+.red-flag-alert > svg {
+  margin-top: 2px;
+}
+.red-flag-alert h2 {
+  font-size: 14px;
+  font-weight: 700;
+}
+.red-flag-alert p {
+  font-size: 11px;
+  line-height: 1.8;
+  margin-top: 7px;
+  color: #ae6469;
+}
+.red-flag-alert a {
+  font-weight: 750;
+  text-decoration: underline;
+  color: #c42f39;
+}
+.results-page {
+  max-width: 900px;
+  margin: 48px auto 25px;
+  animation: fade-in 0.3s ease;
+}
+.eyebrow {
+  font-size: 9px;
+  letter-spacing: 1.6px;
+  color: #829bc0;
+}
+.result-intro h1 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  line-height: 1.5;
+  margin-top: 8px;
+}
+.result-intro p {
+  font-size: 12px;
+  color: #8c98a8;
+  margin-top: 9px;
+}
+.mobile-break {
+  display: none;
+}
+.session-summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 20px 0;
+  margin: 10px 0 24px;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+}
+.session-summary > svg {
+  color: #7d9ec5;
+  margin-top: 3px;
+}
+.session-summary > div {
+  flex: 1;
+  min-width: 0;
+}
+.session-summary strong {
+  font-weight: 600;
+  color: #4f6784;
+}
+.session-summary p {
+  font-size: 11px;
+  color: #91a0b2;
+  margin-top: 5px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.session-summary > button {
+  margin-top: 2px;
+}
+.disease-list {
+  display: grid;
+  gap: 16px;
+}
+.disease-card {
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  overflow: hidden;
+  background: #fff;
+}
+.result-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 23px 25px 0;
+}
+.result-number {
+  font-size: 23px;
+  font-weight: 300;
+  color: #bacce0;
+}
+.result-card-heading h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-top: 1px;
+}
+.match-level {
+  margin-left: auto;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: #8499b3;
+  background: #f4f7fb;
+  font-size: 10px;
+}
+.match-level.high {
+  color: var(--blue);
+  background: #edf4ff;
+}
+.result-card-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  padding: 21px 25px;
+}
+.result-card-body h3 {
+  font-size: 11px;
+  color: #8999ad;
+  font-weight: 500;
+  margin-bottom: 11px;
+}
+.matching-features {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+}
+.matching-features li {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #556f8c;
+}
+.matching-features svg {
+  color: #418bd3;
+}
+.possible-symptoms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.possible-symptoms span {
+  font-size: 10px;
+  color: #8b9aab;
+  background: #f6f8fa;
+  border-radius: 4px;
+  padding: 4px 8px;
+}
+.disease-detail-button {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  padding: 12px 25px;
+  border-top: 1px solid #edf1f6;
+  background: #fcfdff;
+  color: #627f9f;
+  font-size: 11px;
+  text-align: left;
+}
+.disease-detail-button > svg:last-child {
+  margin-left: auto;
+}
+.disease-detail-button:hover {
+  background: #f0f6ff;
+  color: var(--blue);
+}
+.results-note {
+  font-size: 11px;
+  color: #8d9bad;
+  text-align: center;
+  margin-top: 25px;
+}
+.no-results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 40px 25px;
+  color: #7f96af;
+}
+.no-results h2 {
+  font-size: 17px;
+  color: #425f7e;
+}
+.no-results p {
+  font-size: 12px;
+  color: #8b9aad;
+  line-height: 1.9;
+}
+.modal {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0;
+  max-width: 540px;
+  width: calc(100% - 36px);
+  color: var(--text);
+  box-shadow: 0 20px 100px #0b2a4a30;
+  margin: auto;
+  max-height: 85vh;
+}
+.modal::backdrop {
+  background: #071c3366;
+  backdrop-filter: blur(4px);
+}
+.modal-content {
+  padding: 27px 30px;
+  font-size: 13px;
+  line-height: 1.9;
+}
+.modal-content .section-heading {
+  margin-bottom: 20px;
+}
+.modal-content h2 {
+  font-size: 19px;
+}
+.modal-content h3 {
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+.modal-content ul,
+.help-list {
+  padding-left: 20px;
+  color: #667c94;
+  line-height: 2.1;
+}
+.modal-description {
+  color: #667c94;
+}
+.modal-content > p {
+  color: #667c94;
+  font-size: 12px;
+}
+.notice {
+  padding: 15px;
+  background: #f4f7fc;
+  border: 1px solid #e8eef6;
+  border-radius: 7px;
+  color: #8495ab;
+  font-size: 11px;
+  margin-top: 20px;
+}
+.source-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 10px;
+  color: var(--blue);
+  margin-top: 18px;
+}
+.source-links a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.source-links a:hover {
+  text-decoration: underline;
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

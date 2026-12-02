@@ -1,0 +1,49 @@
+{
+  "name": "apayo",
+  "version": "0.4.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:e2e": "playwright test",
+    "models:build": "node scripts/build-models.mjs",
+    "anatomy:build": "node --max-old-space-size=8192 scripts/anatomy/pipeline.mjs",
+    "format": "prettier --write app components constants data features types tests scripts docs styles *.ts *.mjs *.json README.md",
+    "format:check": "prettier --check app components constants data features types tests scripts docs styles *.ts *.mjs *.json README.md",
+    "anatomy:analyze": "python scripts/anatomy/inventory.py"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.1",
+    "lucide-react": "1.48.0",
+    "next": "16.3.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "three": "0.186.1",
+    "three-mesh-bvh": "0.8.3"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.0",
+    "@gltf-transform/extensions": "4.5.0",
+    "@gltf-transform/functions": "4.5.0",
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "26.6.3",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.186.0",
+    "draco3dgltf": "1.5.7",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.3.6",
+    "meshoptimizer": "1.3.0",
+    "prettier": "3.9.9",
+    "sharp": "0.35.5",
+    "tailwindcss": "4.3.3",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3"
+  }
+}

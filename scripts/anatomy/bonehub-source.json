@@ -1,0 +1,721 @@
+{
+  "repository": "BoneHub/visible-human-3d-models",
+  "revision": "ac8de2b38f5ae1a0996053ca0639dd6ae43358f1",
+  "files": [
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/CALCANEUS_LEFT.stl",
+      "bytes": 2437884,
+      "sha256": "adb7e828535941c2db0993eef9721c8064e2580f571800f22fcbe67a76d6340b"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/CUBOID_LEFT.stl",
+      "bytes": 676284,
+      "sha256": "4e9a717a9781768c008333c603edc6352c4319315a6c4aa00476580ff4efe88a"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/INTERMEDIATE_CUNEIFORM_LEFT.stl",
+      "bytes": 335684,
+      "sha256": "6790f11a8d5d8f52fd55bc84da2289507208ce93ee39fd0f174c166048ec8031"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/LATERAL_CUNEIFORM_LEFT.stl",
+      "bytes": 377284,
+      "sha256": "3bc962ca0dcf7489a17ee0b5111229354e71ef51ceee002b357b737a85f93161"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/MEDIAL_CUNEIFORM_LEFT.stl",
+      "bytes": 563884,
+      "sha256": "abf07a9cbd051051059b4352cd1f62c3b1312a31bf2a701441c1debf367be17d"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/METATARSAL_1_LEFT.stl",
+      "bytes": 1011484,
+      "sha256": "c412c53641198b306d71c40829cd5870f0152a8e08d9d32c65254754c9a28829"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/METATARSAL_2_LEFT.stl",
+      "bytes": 683884,
+      "sha256": "8f169c2ccf8ea4b21dd84779c6bfd942d0d6886272afad47ae2f877baf732db9"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/METATARSAL_3_LEFT.stl",
+      "bytes": 623484,
+      "sha256": "96928a79d69add1d25f27630f18600133e0c075be469e3c723275eeb96c193bd"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/METATARSAL_4_LEFT.stl",
+      "bytes": 592084,
+      "sha256": "7c0dde1053f3e36f33308c7497a093633a227a522c22a347ab55b92861805765"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/METATARSAL_5_LEFT.stl",
+      "bytes": 628884,
+      "sha256": "d62ce0ac0450838c3b53e7a1ef09198aebca56f0d8c78d32f052c813e1bcf7fa"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/NAVICULAR_LEFT.stl",
+      "bytes": 649484,
+      "sha256": "0c13d5e5affea6f013872ad0d5212f7d9b6873a1dc5fa6307d6af347bd35a59f"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/PHALANGE_FOOT_1_LEFT.stl",
+      "bytes": 777284,
+      "sha256": "cfd130f3f6f2d039b00a0063b26d56eddb762b190a3ba6df63fbc63d1a5bf1bf"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/PHALANGE_FOOT_2_LEFT.stl",
+      "bytes": 372284,
+      "sha256": "af26d8729ef1832d980877934a5071672cac5a333f28c8014b750a8c11f8f4d0"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/PHALANGE_FOOT_3_LEFT.stl",
+      "bytes": 297284,
+      "sha256": "434e9345a05df10b61d16b12a145c12b387dc7a6ec0c3cfdc4ac1b1ce2b9119f"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/PHALANGE_FOOT_4_LEFT.stl",
+      "bytes": 261284,
+      "sha256": "7bd329b35596dada0eb6881e43ac2069283af10f45deb78bd69c59b3f4b2651e"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/PHALANGE_FOOT_5_LEFT.stl",
+      "bytes": 266884,
+      "sha256": "17b00eab0123d080deaf2356f64eb14185e6d602853f76dc92f4a352cce7d528"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/TALUS_LEFT.stl",
+      "bytes": 1568684,
+      "sha256": "3f322768cd56a4489683ad7bbbf1d8d537532675ac73c8269c9328b888394d56"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/CALCANEUS_RIGHT.stl",
+      "bytes": 2492884,
+      "sha256": "5e6875d292ca36454775cee7ec5ceae4746c2ff682d797087d13a1ecd4112968"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/CUBOID_RIGHT.stl",
+      "bytes": 677684,
+      "sha256": "6d45623a8dc16401bb77f93c6f4b568c07b72ae2c8077632318c7f267cab2ccd"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/INTERMEDIATE_CUNEIFORM_RIGHT.stl",
+      "bytes": 310484,
+      "sha256": "a16080c692c95a9c5471fd42c99c79fcbca16152703a77d6d583d1e4d17b668c"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/LATERAL_CUNEIFORM_RIGHT.stl",
+      "bytes": 379884,
+      "sha256": "e610db2cb0f1384b0832b2c829701763c76e2b2b51e460f5da5395da960cc41c"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/MEDIAL_CUNEIFORM_RIGHT.stl",
+      "bytes": 569684,
+      "sha256": "46cffc714d5dda411465f806502cb72841578e14dafa4a317353bb05f45b6b70"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/METATARSAL_1_RIGHT.stl",
+      "bytes": 1092084,
+      "sha256": "eecfd229f6863b46b20c783ccdd37f734c409e8ee1d02ebea504a534cf861d56"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/METATARSAL_2_RIGHT.stl",
+      "bytes": 656484,
+      "sha256": "6374d1cfad544598a9c09b8e40208f7d8d081836a5fae60a09d6d03cd51fc779"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/METATARSAL_3_RIGHT.stl",
+      "bytes": 627284,
+      "sha256": "fd82d0fa2994ec1d196ee2109a7a3e465c1bddcc97758d9db5e6ebb4ccba2870"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/METATARSAL_4_RIGHT.stl",
+      "bytes": 587684,
+      "sha256": "e5297330b496b9bbf2bb7675db86b94f98a6083c0595433da67f07c0ed0aaaf0"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/METATARSAL_5_RIGHT.stl",
+      "bytes": 621484,
+      "sha256": "9c7a09a1802b9852bd1345031e2c073281b6d83706dc646a29559db2f891565a"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/NAVICULAR_RIGHT.stl",
+      "bytes": 619484,
+      "sha256": "e51a30c6573922455aab5069cf3289557e991e9c61cb917a42f20aad878eeba8"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/PHALANGE_FOOT_1_RIGHT.stl",
+      "bytes": 722684,
+      "sha256": "c6eab5b830ef3f9c0ae0e79dcc5c8c499a30341391eaadfe99ef647c4e4c42a5"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/PHALANGE_FOOT_2_RIGHT.stl",
+      "bytes": 356284,
+      "sha256": "fe1d23922d28a4226f46cc4e449fd0fda11faa934d985d392c813cf7b7c7b5c4"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/PHALANGE_FOOT_3_RIGHT.stl",
+      "bytes": 327484,
+      "sha256": "55fa37d8c6c7814e2029675fb0c58564aa7cbeaf71e934138504c256dff225f5"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/PHALANGE_FOOT_4_RIGHT.stl",
+      "bytes": 286684,
+      "sha256": "09360d17aec16e9374a8718080a6bf3fd4e0d63d2ac8f844fb8f5de1e5e7bbac"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/PHALANGE_FOOT_5_RIGHT.stl",
+      "bytes": 248484,
+      "sha256": "f7b034a87dda2221fb0e4d5f73333095540ad703fad81c376f46a45891f4115f"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/TALUS_RIGHT.stl",
+      "bytes": 1568284,
+      "sha256": "6af24dab667e03f174101154f03d7be5cc99406d1dd08a131b1d320cf9299145"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/CAPITATE_LEFT.stl",
+      "bytes": 294084,
+      "sha256": "5dc1ba8cba0162ea6135471a945fa8d3f194bcfcf744d8b6cd0c2feae0a1331e"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/HAMATE_LEFT.stl",
+      "bytes": 234284,
+      "sha256": "9eeed90311f4f0b9ac1687e2edd80a4557eeb62e1c6d9d869649db33d139f611"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/LUNATE_LEFT.stl",
+      "bytes": 201684,
+      "sha256": "3f79cefc23f08b90f6f816e53eb2be313d57b7bed5d7395533ebb102b94055ab"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/METACARPAL_1_LEFT.stl",
+      "bytes": 478284,
+      "sha256": "597004e6042a69101bb598fd6417a3605fa93f99422779898c62476686ad6cbe"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/METACARPAL_2_LEFT.stl",
+      "bytes": 616884,
+      "sha256": "783b9ef1f2a0b69b0d555b8cfad52e94331d9b6682da230e6df4a22e8343538d"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/METACARPAL_3_LEFT.stl",
+      "bytes": 616484,
+      "sha256": "bab79c0f34bbbd1404ed67d12753968ea56ceefbf7e847e97a0d465f808ab9f2"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/METACARPAL_4_LEFT.stl",
+      "bytes": 415484,
+      "sha256": "12d3f53f9067c8aa52da0e00e7570154965e5f3941cae31573b665f704da1a87"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/METACARPAL_5_LEFT.stl",
+      "bytes": 397084,
+      "sha256": "6834e803e4da6e9ecd298c738b04330fe42b6507cb8bc8260230636c80fd187e"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/PHALANGE_HAND_1_LEFT.stl",
+      "bytes": 430484,
+      "sha256": "443b8610a4c6b9a42d1dfec70e9a458c36e02bd0e6514f8bb0a8a53659e7e2a9"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/PHALANGE_HAND_2_LEFT.stl",
+      "bytes": 639084,
+      "sha256": "a730faae85e8bb992a77382a3031778092714b75e62967101b7779b11616cf38"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/PHALANGE_HAND_3_LEFT.stl",
+      "bytes": 748084,
+      "sha256": "ee41cad3e3bb2f852e3d19302610f11ffa036061671a2f8f6f2a2b1dc07af2b1"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/PHALANGE_HAND_4_LEFT.stl",
+      "bytes": 662884,
+      "sha256": "efa2354c3e88375f5667c2358bf5cf4609d641f1f55b6f10354b13644f62ddc2"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/PHALANGE_HAND_5_LEFT.stl",
+      "bytes": 457084,
+      "sha256": "cd4c884318547ef1b8c9a9470da0ab6bc834898f020bcde59a44fc89daf3ac07"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/PISIFORM_LEFT.stl",
+      "bytes": 101884,
+      "sha256": "dc4055eaf7f482e3795c8631435590e1c51ba3cbe9cc7961c0e4b383f27286bf"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/SCAPHOID_LEFT.stl",
+      "bytes": 274684,
+      "sha256": "2aa68194f499b73e2e26cc784fd0528730d59c421948eb0a68cfb3ed94cd09ef"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/TRAPEZIUM_LEFT.stl",
+      "bytes": 228284,
+      "sha256": "11d499a075fedf4e48c7b852e1e550074bec481488fca61d16d41f961f771f4f"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/TRAPEZOID_LEFT.stl",
+      "bytes": 92484,
+      "sha256": "32aefbfb3b4e0bfe188ee485bcf3780e28e187534011830aefc0d8b74d7d6fd6"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/TRIQUETRUM_LEFT.stl",
+      "bytes": 158684,
+      "sha256": "1c9b17c9895a82147750e07083e3e387ad876f66e95f1953bc3f940d3b5fd279"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/CAPITATE_RIGHT.stl",
+      "bytes": 280084,
+      "sha256": "4daa50bcfc4231a04950ea3a19e3d498f5fba923e8ec41e4bef25a4da08501b0"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/HAMATE_RIGHT.stl",
+      "bytes": 232684,
+      "sha256": "982c51cc2b4891240ae9d56aa891675f1159b5da45492ec42649be4474b4b4ce"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/LUNATE_RIGHT.stl",
+      "bytes": 200484,
+      "sha256": "7f9cbe72f588c1b7cf5fd54014ffd1070e77548908ac5c327d9b6ca2f487ecec"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/METACARPAL_1_RIGHT.stl",
+      "bytes": 482284,
+      "sha256": "af6f4c1afa577afd7a656fddbfe5d83b3023a82bd30eb6a2809794bfb8d248f0"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/METACARPAL_2_RIGHT.stl",
+      "bytes": 615684,
+      "sha256": "6dba487e13a466d244493ef44f02de0c450867710ab89c169ed50cce36f70796"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/METACARPAL_3_RIGHT.stl",
+      "bytes": 596684,
+      "sha256": "0e21fbaec791736f80abc88ea2b42f5ac280b6ba2618b489c7bbfd012ff47275"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/METACARPAL_4_RIGHT.stl",
+      "bytes": 406484,
+      "sha256": "780db34c6ce25b1665698bfc9aaa1fde4cb9aec79c67dc3f83fc028711ff5efb"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/METACARPAL_5_RIGHT.stl",
+      "bytes": 386684,
+      "sha256": "d0665a4b2869ebec58f64514d4522cf369ffb741927bdc532493a1771b6853ac"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/PHALANGE_HAND_1_RIGHT.stl",
+      "bytes": 408684,
+      "sha256": "76c153aba4eddab71a0fa20a90804659e6f9708cffe2af887a8570a97b3b119f"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/PHALANGE_HAND_2_RIGHT.stl",
+      "bytes": 652284,
+      "sha256": "e1afc8c737df28f40f3b63aa6fb83c70b0f8556dd602145776ad8ad3c681d29b"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/PHALANGE_HAND_3_RIGHT.stl",
+      "bytes": 711884,
+      "sha256": "120fd8b4ffa4712c9066b9cfa0a5f322453e497f156fe5a3ee81df48a604e62e"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/PHALANGE_HAND_4_RIGHT.stl",
+      "bytes": 615284,
+      "sha256": "c04ccc76ec8db07f271bcc2af6bd599673d71d296fbc1669e12f670dcc835a78"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/PHALANGE_HAND_5_RIGHT.stl",
+      "bytes": 451084,
+      "sha256": "291032ac33644e45b29ff86f0a79bac1f20f013a2ac409e1ed1e69770cf172e7"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/PISIFORM_RIGHT.stl",
+      "bytes": 109684,
+      "sha256": "7267c8c55ff19ca3e53ea610a879277e3e7a62b668e27eeacd9dd3202b74806b"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/SCAPHOID_RIGHT.stl",
+      "bytes": 265284,
+      "sha256": "0629328e1ec69a66dda0fa0d34925ebe1109f87dd65e90c4c9a1bf32e25b023e"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/TRAPEZIUM_RIGHT.stl",
+      "bytes": 200484,
+      "sha256": "ace4883521d10d406b77d77bb7bf9a560da9c02fb943a09dae55679507195957"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/TRAPEZOID_RIGHT.stl",
+      "bytes": 132684,
+      "sha256": "e8a9aae5ddc926c892a950c74f09a22c525cc248b2684cf5d871598f064cd10d"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/TRIQUETRUM_RIGHT.stl",
+      "bytes": 160084,
+      "sha256": "35d56b41d5ae831574bd670262c697538b9d2cef062347de1dd0a8eda64e0180"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_LEFT/FEMUR_LEFT.stl",
+      "bytes": 12512884,
+      "sha256": "0b4966022c37708c8e7ebc62836003b2e6be8a2e29841db326d20d68ad538ff4"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_LEFT/FIBULA_LEFT.stl",
+      "bytes": 3044284,
+      "sha256": "83ef606e5dee7bc1b3f35a61736c566b5d90ccd25ea5332fb73e0b2d95edc3a8"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_LEFT/HIP_LEFT.stl",
+      "bytes": 14247084,
+      "sha256": "2741340e19380df5f89aa2c402d6f2f9046ac74e5c4118f0e3456f21b77004a0"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_LEFT/PATELLA_LEFT.stl",
+      "bytes": 995884,
+      "sha256": "1ef6861750145e6b4a1e3c578c993790be90e823f3a89190214788ffeba126a8"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_LEFT/TIBIA_LEFT.stl",
+      "bytes": 8185284,
+      "sha256": "4dd60dfba89bf4822da9b5dc123e8f5cef17d6e2f9b57583e7f9def6e11bb276"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_RIGHT/FEMUR_RIGHT.stl",
+      "bytes": 12554884,
+      "sha256": "0136d11c03268b71b2e4011367d56caaad63e8ca9c7b81416b116df3d93a25de"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_RIGHT/FIBULA_RIGHT.stl",
+      "bytes": 3059684,
+      "sha256": "8536f9936175e5cecb595c4b84ac1ce8af59fa42595a488dfc7c3b8eab0cf40d"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_RIGHT/HIP_RIGHT.stl",
+      "bytes": 14075284,
+      "sha256": "ad1783ea8749aaf7c84d53bbfbbec5eb494f38a0cbfa48b4bd7e89b30aa044e6"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_RIGHT/PATELLA_RIGHT.stl",
+      "bytes": 1020684,
+      "sha256": "61c4946fdfedefd5c584d935f93a987fe366490d2dae5f2fd2bf061e4aa5191a"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_RIGHT/TIBIA_RIGHT.stl",
+      "bytes": 8270484,
+      "sha256": "0c262cf9c7a188934a1296382eb6bf3ffb72cc41b14d76e0457025225d54d68b"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SKULL/SKULL_CRANIAL_MAXILLA.stl",
+      "bytes": 41564484,
+      "sha256": "4fa5023f7b3f2dc10f1a5c45d58f58b7b17f1160c78899e9a4bd0fd85dec1e2f"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SKULL/SKULL_MANDIBLE.stl",
+      "bytes": 3797284,
+      "sha256": "1507a95eb5a26470a1b98de94df691862525d942ba5d3111db317fc2b36545b9"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/SACRUM.stl",
+      "bytes": 9577684,
+      "sha256": "d37a016c1161b79f3f154a37516df0447eaa3396967e623f88fb3251e008ae95"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_C1.stl",
+      "bytes": 1585684,
+      "sha256": "db86c1604d54634e551eff6892864a782e493feaaac742854988342bb18b5ff6"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_C2.stl",
+      "bytes": 1409284,
+      "sha256": "ff9037102f7aeb1cdc44fd6c415f7cd1ecfebdb66eabe9ff05dde797ef2cc081"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_C3.stl",
+      "bytes": 1047884,
+      "sha256": "974d319aad043677dc9dbf68262897a01417940cb73afefa993eb4054a435d72"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_C4.stl",
+      "bytes": 1062484,
+      "sha256": "8052b72552b2e2f4fb70baee06a872afc5523ccc56834916169879953b2874d3"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_C5.stl",
+      "bytes": 1215484,
+      "sha256": "c3e502c01e8b478d5578476661220ba341dbcbee2b7dcbf9ab760bc080aadaaa"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_C6.stl",
+      "bytes": 1266884,
+      "sha256": "77161e4e1309cccd047c00e667ae8f579e347f3d1e1623ce8b77699a5b410b71"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_C7.stl",
+      "bytes": 1459684,
+      "sha256": "1e1c99c78f1b1ef1bbaaccdea3e6fc955d7b3b320dd923bd058636cc3dc1d1d3"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_L1.stl",
+      "bytes": 2637884,
+      "sha256": "d1eddbd549bd69184cbf01ebac069e4f17c6066e22d015900494516744090daa"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_L2.stl",
+      "bytes": 3041284,
+      "sha256": "965f8ff63c4cfd5ff8c70fc99b44948957fb4965a617e8542aa7f2fd5e3b720a"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_L3.stl",
+      "bytes": 3448284,
+      "sha256": "96b0a7422798df5cd16bb01029b98b57b646e4e4604228853d94b3176eb2b6fc"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_L4.stl",
+      "bytes": 3515684,
+      "sha256": "8a213cd1dae985202b754daf9395740ab5438636d6ceca07feb1f304a20a4dec"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_L5.stl",
+      "bytes": 3395884,
+      "sha256": "e4b7078556a2aea42f9a59135841f4ed015a862f1a316a7d06ccb896b55516fa"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_L6.stl",
+      "bytes": 3560484,
+      "sha256": "d7a6b34ca7d43f8792c8b9f332731a197e01fbede364738a9c50a8ffb2e47de3"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T1.stl",
+      "bytes": 1607684,
+      "sha256": "7ce598e2ec43c4a662d3146741f247471ac057acb3959d4be22ca83c3e33fe15"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T10.stl",
+      "bytes": 2078684,
+      "sha256": "b9e3ae571ffbdf0f2ed26795a4163d9c8f82ffd8cd8ade00bdb90f94143cddfd"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T11.stl",
+      "bytes": 2146684,
+      "sha256": "53f57a9dc8ff69bb40c627d4fbe7433454e72a01d2c2a065d241a46537d7a3e1"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T12.stl",
+      "bytes": 2285684,
+      "sha256": "5ead35770cfd1cfdba3207315c8af640fb48630eb067e6fb47f09e54443c3c8f"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T2.stl",
+      "bytes": 1657884,
+      "sha256": "85805affdec76150347b5686ea2b99d0d5cea07ebaa3a30f01ea4312928d2b2d"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T3.stl",
+      "bytes": 1684484,
+      "sha256": "fc62b0795b538bb368574cb496b88f64122e009058a5c126355e650032e3ad3b"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T4.stl",
+      "bytes": 1662084,
+      "sha256": "7d37a54c8e0c08f4692e9fe8a9e9380bac872693074a04ddca7388626a9b8075"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T5.stl",
+      "bytes": 1659884,
+      "sha256": "9d459d13e5ea54c2871d1796b6e1dce1dff8d860a0bd7e4850e976e69d237f84"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T6.stl",
+      "bytes": 1711284,
+      "sha256": "5e7ba74cf452806727a80162a536da133b9c922ee3854d3708f2798afee565ab"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T7.stl",
+      "bytes": 1784884,
+      "sha256": "d189cd005da68a09b2d095c5933b2301aafc664300bd2b9eb414b9ee31066473"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T8.stl",
+      "bytes": 1868484,
+      "sha256": "571a6ce962b45ea2fba56dd3c582228ca043963c15e02c7dff9a2c92f82ebf62"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T9.stl",
+      "bytes": 1879884,
+      "sha256": "9b6c3c5a8c9e43996e2c0bf181e0897ce5dc8ef238ed38598858806180c082ed"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_10_LEFT.stl",
+      "bytes": 1646684,
+      "sha256": "c20d9de58952891d01f01867b360b3a2b54f16f8505ca23e472d202055985755"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_10_RIGHT.stl",
+      "bytes": 1469284,
+      "sha256": "eaa70da63ff816ff65ad0a4f297bb1f05e4711dfea80f3ff440b8a1e5a566ef4"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_11_LEFT.stl",
+      "bytes": 1213884,
+      "sha256": "c6b354984eda5e7933eec690b661b4e7e3d04d693da32a328b60bc24b4f3a324"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_11_RIGHT.stl",
+      "bytes": 1272084,
+      "sha256": "f8d1ca4fbc7ece390c23167475ca9573015988f355572ee29bff476128f560d2"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_12_LEFT.stl",
+      "bytes": 724484,
+      "sha256": "729e133e437eb15e90b58dfc582ac4e13f7432b57029fc6756f4492c8de43375"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_12_RIGHT.stl",
+      "bytes": 912484,
+      "sha256": "d408d07bf5d3a0d7e59a20a50c789ac9e4fdff27cafec03bd7b7006cb1408b95"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_1_LEFT.stl",
+      "bytes": 1321884,
+      "sha256": "d7ded36f9b97192ddb095d4af95b1e360fb96d9179989954a54a78839b85c094"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_1_RIGHT.stl",
+      "bytes": 1438084,
+      "sha256": "78b274915e3cb0aedabf916552b2e35ea0392f9b20ee2bcd99f703d5d5c21823"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_2_LEFT.stl",
+      "bytes": 1626884,
+      "sha256": "34139f952f62ea72d638f9b9ace2ab8d53e0ba1bd53fe6aa5c08fecfbfba3199"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_2_RIGHT.stl",
+      "bytes": 1532884,
+      "sha256": "4a938b074321ac87bbd216d53c85aed7c99c5b2d5641c8d8ff8bff9f33c52a3d"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_3_LEFT.stl",
+      "bytes": 1771084,
+      "sha256": "3ff40c96475e4588af439bc98b9775e5554a747624562a613f99da2cb8cf969a"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_3_RIGHT.stl",
+      "bytes": 1699484,
+      "sha256": "0ec17eaa0600b383b7b313454909a14c599b05ca083a1401c1b1402f53fc6a27"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_4_LEFT.stl",
+      "bytes": 1864084,
+      "sha256": "b1247d97d64b19fe6f84b18cbf9d1ed01cb43344d0ad7253d8bd4d1067b4e112"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_4_RIGHT.stl",
+      "bytes": 1818684,
+      "sha256": "7fa72e530e830975db16e7655ce8f293878ec2b65e1105cefeb1e3569d4663cc"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_5_LEFT.stl",
+      "bytes": 1969684,
+      "sha256": "89fd3da4ce2bae0eeebaa5f66a63b31974ab5e91df264b0c53c0d765b5ae4031"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_5_RIGHT.stl",
+      "bytes": 1937684,
+      "sha256": "07a520e8724b3a3e3d51d9abc092fc0ec69a6e8cb25f7b785011537925a9da96"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_6_LEFT.stl",
+      "bytes": 1959884,
+      "sha256": "a4616ed649e5cd548bbad43461b435fc27fa017cd4892cd773da07ed5e107532"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_6_RIGHT.stl",
+      "bytes": 2003484,
+      "sha256": "8aa4bf1aa772ca37327def0dca22c78e94c5ae7f74a9a5b9f253cb4410347646"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_7_LEFT.stl",
+      "bytes": 2115084,
+      "sha256": "31fb748a498754579ad00058bfb2527c69d293befa077f565815c21c06269184"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_7_RIGHT.stl",
+      "bytes": 2141284,
+      "sha256": "e7fc7b8e365586b2feabcb007873f9a1b3f5f1d48e5627e858a87eea22d5180d"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_8_LEFT.stl",
+      "bytes": 2048884,
+      "sha256": "406cd2042ddb0135f815f64756db47e9b2964d4786b6fe1cb624647bf8a82be7"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_8_RIGHT.stl",
+      "bytes": 1997684,
+      "sha256": "92bcd56e58471e6bede8559ef6b143c8289fe4da60504bf1efe9cb0a14e4fe7a"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_9_LEFT.stl",
+      "bytes": 1869284,
+      "sha256": "9ecff2bcad56c682a97f1c9d238550099fc105bccc1f7e002be7124e922117e2"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_9_RIGHT.stl",
+      "bytes": 1884084,
+      "sha256": "8f3b621a81dd49244c67f05b22bd88c2b030ab7d4d4e2cdb51d21ec44d7f1f6f"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/THORAX/STERNUM.stl",
+      "bytes": 3089684,
+      "sha256": "651cf285e48ba1a1cc74cf34bfa68b9488b34affb5456098f46609b4f145e3a8"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_LEFT/CLAVICLE_LEFT.stl",
+      "bytes": 1879284,
+      "sha256": "c11627952ad8692a41d1a916fc1c06ec81b208a7654b1aaafc40d9f6e2894b5e"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_LEFT/HUMERUS_LEFT.stl",
+      "bytes": 5721884,
+      "sha256": "3ecf33ee2ae5b3249a514ef74f0d622de7161084402de88d870c6fe9c3086d2d"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_LEFT/RADIUS_LEFT.stl",
+      "bytes": 2573884,
+      "sha256": "8d005a271885a4996725f1dd612e24c6ff28e52bebddae711f11f9e0a423490c"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_LEFT/SCAPULA_LEFT.stl",
+      "bytes": 7382684,
+      "sha256": "292960ac0a6bb78574769cc13603c56050e939070900de12ea197139343d51c4"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_LEFT/ULNA_LEFT.stl",
+      "bytes": 2850084,
+      "sha256": "a9c7225af62c7728125cc6b21ef731aaf9ebc2c33caa1a1e3abcf71e0338ef2b"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_RIGHT/CLAVICLE_RIGHT.stl",
+      "bytes": 1988484,
+      "sha256": "1c97829c44bfd3cf0c5438c3c7aed7511bbbb21aaae83324ffd677971b59fc34"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_RIGHT/HUMERUS_RIGHT.stl",
+      "bytes": 5154284,
+      "sha256": "5ada1affb294075b164753926288cde0f03f08ea615f01115dfe4fbb041555c4"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_RIGHT/RADIUS_RIGHT.stl",
+      "bytes": 2190084,
+      "sha256": "e2ceeef48f53414f6a4be459d33f9b4b3f2f56415ae901831e360f3b5cf40af2"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_RIGHT/SCAPULA_RIGHT.stl",
+      "bytes": 7354684,
+      "sha256": "f0a06280b203ab3593c4eee6221968419ed712e6b22668b094690a976f717763"
+    },
+    {
+      "path": "visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_RIGHT/ULNA_RIGHT.stl",
+      "bytes": 1431484,
+      "sha256": "53d1f9368f1cd5decaf5c7da97b9e432a0dd886a2b3a1536c62b3ff72d6b80c6"
+    }
+  ]
+}

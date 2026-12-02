@@ -1,0 +1,5 @@
+BodyParts3D, Copyright© The Database Center for Life Science licensed by CC Attribution-Share Alike 2.1 Japan.
+Source: https://dbarchive.biosciencedbc.jp/data/bodyparts3d/20110915/README_e.html
+License: https://creativecommons.org/licenses/by-sa/2.1/jp/
+APAYO modifications (2026): filtering, stable IDs, normalized coordinates, surface segmentation, normals, materials, per-object simplification, Meshopt compression. These adapted male GLBs are distributed under CC BY-SA 2.1 Japan.
+No endorsement by the original authors.

@@ -1,0 +1,5 @@
+Human Reference Atlas united female v1.10
+Authors: Kristen Browne; Heidi Schlehlein.
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Source: https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/metadata.json
+APAYO modifications: structure filtering, baked world transforms, coordinate normalization, surface regions, normals, PBR materials, per-object LOD and Meshopt compression. Original anatomy retained; no authors endorsement.

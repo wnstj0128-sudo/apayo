@@ -1,0 +1,53 @@
+{
+  "downloadDate": "2026-10-01",
+  "files": [
+    {
+      "path": "hra-female/source.glb",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/assets/3d-vh-f-united.glb",
+      "sha256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+      "bytes": 374505632
+    },
+    {
+      "path": "hra-female/metadata.json",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/metadata.json",
+      "sha256": "b9f137b1176c31419c68b78ac87f0926f874dad22f56d4dde7df3e2f15bab501",
+      "bytes": 8855
+    },
+    {
+      "path": "hra-female/graph.json",
+      "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/graph.json",
+      "sha256": "0f8bbde4cd92676f6c5899d5d69a2bdb2ad386669bc1f374a56cb210d88f5176",
+      "bytes": 80771
+    },
+    {
+      "path": "bodyparts3d-v3/BodyParts3D_3.0_obj_95.zip",
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/20110915/BodyParts3D_3.0_obj_95.zip",
+      "sha256": "4b4faf3b043f54aa9e5de3cdef584381793434ddb7472855b8d9abebdee002de",
+      "bytes": 547270545
+    },
+    {
+      "path": "bodyparts3d-v3/parts_list_e.txt",
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/20110915/parts_list_e.txt",
+      "sha256": "824a34ed939a53375037d0d68b88ad2b63b1f0ae15a585632af2a63c2ab2e4af",
+      "bytes": 49357
+    },
+    {
+      "path": "bodyparts3d-v3/composite_parts.txt",
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/20110915/composite_parts.txt",
+      "sha256": "17cd3611eb6b46558f983f890273fdb19f93806150ed95f6611acf4b81e90bc2",
+      "bytes": 737997
+    },
+    {
+      "path": "bodyparts3d-v3/conventional_part_of.txt",
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/20110915/conventional_part_of.txt",
+      "sha256": "5eabf78c3b4eb3d483d6b5af22b127f5615d1d22b2caf8dc1af831085704392b",
+      "bytes": 140012
+    },
+    {
+      "path": "bodyparts3d-v3/README_e.html",
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/20110915/README_e.html",
+      "sha256": "0c2913b3c51f2c6b248ac054acfd0b2a72940386199ca95fa9aa848bd69746e0",
+      "bytes": 13104
+    }
+  ]
+}

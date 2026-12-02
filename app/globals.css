@@ -1,0 +1,204 @@
+@import "tailwindcss";
+
+.female-shortcuts {
+  padding: 16px 0;
+  border-bottom: 1px solid #e6eaf0;
+}
+.female-shortcuts h3 {
+  font-size: 13px;
+  font-weight: 650;
+}
+.female-shortcuts p {
+  font-size: 11px;
+  color: #637086;
+  margin: 6px 0 10px;
+}
+.female-shortcuts > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.female-shortcuts button {
+  border: 1px solid #d9e1ee;
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 12px;
+  background: #f8fafc;
+}
+.female-shortcuts button[aria-pressed="true"] {
+  color: #1457c5;
+  background: #eaf1ff;
+  border-color: #8baded;
+}
+.clinical-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: #5d6c7d;
+  line-height: 1.75;
+  margin: 16px 0;
+}
+.clinical-note svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.finding-review,
+.findings-summary,
+.care-summary {
+  padding: 24px;
+  margin: 22px 0;
+  background: #fff;
+  border: 1px solid #dce4ee;
+  border-radius: 16px;
+}
+.finding-review legend,
+.findings-summary h2 {
+  font-size: 16px;
+  font-weight: 650;
+}
+.finding-review p {
+  font-size: 13px;
+  color: #5d6c7d;
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+.finding-review > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.finding-review label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+  padding: 8px;
+  background: #f3f6fc;
+  border-radius: 7px;
+}
+.care-summary {
+  background: #edf4ff;
+  border-color: #cbdcf7;
+}
+.care-summary.urgent {
+  background: #fff3f1;
+  border-color: #edb9ae;
+}
+.care-summary h2 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 10px 0;
+}
+.care-summary p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-top: 8px;
+}
+.care-summary .primary-button {
+  display: inline-flex;
+  margin-top: 16px;
+}
+.findings-summary ul {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+.findings-summary li {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+  font-size: 14px;
+}
+.findings-summary li svg {
+  flex-shrink: 0;
+  color: #2465bd;
+  margin-top: 3px;
+}
+.findings-summary small {
+  display: block;
+  color: #667489;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+.guide-heading {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 30px;
+}
+.clinical-guide > p {
+  padding: 0 24px;
+  font-size: 14px;
+  line-height: 1.9;
+  color: #4b5b70;
+}
+.clinical-guide > h3 {
+  padding: 20px 24px 8px;
+  font-size: 13px;
+  font-weight: 650;
+}
+.clinical-guide > .matching-features {
+  padding: 0 24px 16px;
+}
+.clinical-guide .next-step {
+  padding: 18px 24px;
+  background: #f6f8fb;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.clinical-guide .source-links {
+  padding: 14px 24px;
+  font-size: 12px;
+}
+.care-badge {
+  margin-left: auto;
+  font-size: 12px;
+  white-space: nowrap;
+  color: #275c9e;
+  border-radius: 6px;
+  background: #eef4fc;
+  padding: 5px 8px;
+}
+.isolate-button {
+  pointer-events: auto;
+  border-radius: 8px;
+  border: 1px solid #ccd9eb;
+  padding: 8px 14px;
+  background: #fff;
+  color: #265e9f;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+.isolate-button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+@media (max-width: 600px) {
+  .finding-review,
+  .findings-summary,
+  .care-summary {
+    padding: 18px;
+  }
+  .care-summary h2 {
+    font-size: 19px;
+  }
+  .clinical-guide .result-card-heading {
+    flex-wrap: wrap;
+  }
+  .care-badge {
+    margin-left: 0;
+  }
+}
+@import "../styles/workspace.css";
+@import "../styles/clinical-flow.css";
+@import "../styles/clinical-responsive.css";
+@theme inline {
+  --color-primary: #1463ff;
+  --color-navy: #0b2a4a;
+  --color-background: #f7f9fc;
+  --color-border: #e4e9f0;
+  --font-sans:
+    "Pretendard", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
+}

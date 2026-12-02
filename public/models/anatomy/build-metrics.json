@@ -1,0 +1,46 @@
+{
+  "version": "0.2.0",
+  "compression": "KHR_draco_mesh_compression",
+  "models": {
+    "male": {
+      "high": {
+        "url": "/models/anatomy/skin/male/high.glb",
+        "triangles": 107024,
+        "bytes": 764252
+      },
+      "medium": {
+        "url": "/models/anatomy/skin/male/medium.glb",
+        "triangles": 60156,
+        "bytes": 563756
+      },
+      "low": {
+        "url": "/models/anatomy/skin/male/low.glb",
+        "triangles": 38586,
+        "bytes": 453756
+      }
+    },
+    "female": {
+      "high": {
+        "url": "/models/anatomy/skin/female/high.glb",
+        "triangles": 107024,
+        "bytes": 765172
+      },
+      "medium": {
+        "url": "/models/anatomy/skin/female/medium.glb",
+        "triangles": 60124,
+        "bytes": 564312
+      },
+      "low": {
+        "url": "/models/anatomy/skin/female/low.glb",
+        "triangles": 39618,
+        "bytes": 460508
+      }
+    }
+  },
+  "textures": {
+    "normal": "skin-normal.png",
+    "roughness": "skin-roughness.png",
+    "size": 256
+  },
+  "notes": "Procedural skin shading, not scanned skin. Surface regions remain approximate."
+}
